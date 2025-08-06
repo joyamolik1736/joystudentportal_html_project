@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+</head>
+
+<body>
+    <!-- opening  and closing -->
+    <header>
+        <h1>Welcome to joy Student Portal</h1>
+        <nav>
+            <ul>
+                <li>Profile</li>
+                <li>Courses</li>
+                <li>Feedback</li>
+                <li>Media</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--  -->
+        <hr />
+        <section id="student_profile">
+            <h2>Student Profile</h2>
+            <!-- alt + shift + down/up arrow -->
+            <p> <strong>Name: </strong> John Doe </p>
+            <p> <strong>Student ID: </strong> JD_100 </p>
+            <p> <strong>Email:</strong> john_doe001@email.com </p>
+            <img src="https://logodix.com/logo/1301580.jpg" alt="JD" width="150" height="150" />
+        </section>
+
+        <section id="courses">
+            <h2>Enrollment Courses</h2>
+
+            <table border="2" cellpadding='10' cellspacing='0'>
+                <thead>
+                    <th>Course name</th>
+                    <th>Course detail</th>
+                    <th>Credit</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>html</td>
+                        <td>Hyper Text Markup Language</td>
+                        <td>8</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr />
+
+        <hr />
+        <section>
+            <h2>📝 Feedback Form </h2>
+            <form>
+                <label for="name">Name: </label>
+                <input type="text" id="name">
+
+                <h3>Rate this portal</h3>
+                <input type="radio" name="rating" id="good">
+                <label for="good">Good</label>
+
+                <input type="radio" name="rating" id="ok">
+                <label for="ok">Okay</label>
+
+                <input type="radio" name="rating" id="bad">
+                <label for="bad">Bad</label>
+                <br>
+                <br>
+                <label for="message">Message:</label>
+                <textarea id="message" cols="40" rows="4"></textarea>
+                <br>
+                <br>
+                <br>
+                <br>
+
+                <select>
+                    <option>Select below Options</option>
+                    <option value="HTML5">Hyper Text Markup Language</option>
+                    <option value="CSS3">Cascading Style Sheet</option>
+                    <option value="JS">Java Script</option>
+                </select>
+
+                <br>
+                <br>
+                <br>
+                <br>
+
+
+                <input type="checkbox" id="choice">
+                <label for="choice">Subscribe to our News Letter</label>
+                <br>
+                <br>
+                <br>
+                <br>
+                <input type="button" value="Submit">
+            </form>
+        </section>
+        <hr />
+    </main>
+</body>
+
+</html>
